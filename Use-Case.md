@@ -1,0 +1,4 @@
+-User creates account and logs in
+-user creates shopping list
+-user edits shopping list
+-User views list
